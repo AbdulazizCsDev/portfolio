@@ -39,9 +39,11 @@ function detectIntent(text) {
   if (!text) return null;
   if (/cert|شهادة|شهادات|ibm|tensorflow|aws/i.test(text))
     return { section: 'about', highlight: 'certs' };
+  if (/ejada|trainee|project manage|إجادة|تدريب|مدير مشروع|إدارة المشاريع|إدارة مشاريع/i.test(text))
+    return { section: 'experience' };
   if (/board.?room|hackathon|himmah|agrocure|هاكاثون|همة|همّة|مجلس الإدارة|أجروكيور/i.test(text))
     return { section: 'projects', highlight: 'projects' };
-  if (/project|مشروع|مشاريع|aime voice|hanak|spy|game|tweet|forecast|car.?wash/i.test(text))
+  if (/project|مشروع|مشاريع|aime voice|hanak|حنك|spy|game|tweet|forecast|car.?wash/i.test(text))
     return { section: 'projects', highlight: 'projects' };
   if (/experience|bootcamp|quality assurance|خبرة|خبرات|معسكر|ضمان الجودة/i.test(text))
     return { section: 'experience' };

@@ -4,6 +4,12 @@ import './Skills.css';
 // Category icons, keyed by the `icon` field in t.skills.categories. Inline SVG
 // rather than emoji: they take the theme colour and render the same on every OS.
 const CATEGORY_ICONS = {
+  clipboard: (
+    <>
+      <rect x="5" y="5" width="14" height="16" rx="2" />
+      <path d="M9 3h6v4H9zM8.5 12.5l1.5 1.5 2.5-3M14.5 13h1.5M8.5 17.5h7.5" />
+    </>
+  ),
   bot: (
     <>
       <rect x="4" y="8" width="16" height="12" rx="3" />
